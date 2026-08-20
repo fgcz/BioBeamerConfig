@@ -24,7 +24,7 @@
         simulate_delete="true"
         robocopy_mov="false"
         func_target_mapping=""
-        pattern=".+\.(raw|tdf|tdf_bin)$"
+        pattern=".+\.(raw|tdf|tdf_bin|bin)$"
         source_path="/tmp/tus_source/"
         tus_endpoint="http://localhost:1337/files"
         tus_container_pattern="p([0-9]+)"
